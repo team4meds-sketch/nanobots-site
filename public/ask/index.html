@@ -5,11 +5,11 @@
 <meta name="robots" content="noindex,nofollow"><meta name="theme-color" content="#192149">
 <title>Задай вопрос учёному — НАНОБОТЫ</title>
 <meta name="description" content="Что ты хочешь узнать у учёного? Предложи вопрос для нового выпуска Наноботов.">
-<link rel="icon" href="../favicon.ico"><link rel="stylesheet" href="ask.css"><script src="ask.js" defer></script>
+<link rel="icon" href="../favicon.ico"><link rel="stylesheet" href="ask.css"><script src="ask.js?v=yandex-forms-1" defer></script>
 </head>
 <body>
 <a class="skip" href="#question-form">К форме</a>
-<div class="review-note">Форма временно недоступна · приём вопросов скоро откроется.</div>
+
 <header class="wrap"><a href="/" aria-label="На главную Наноботов"><img src="../assets/logo-transparent.webp" alt="НАНОБОТЫ" width="108" height="72"></a><span>Большая наука<br>в маленьком мире</span><a class="home" href="/">На сайт <span aria-hidden="true">↗</span></a></header>
 <main class="wrap">
 <section class="intro" aria-labelledby="title">
@@ -24,28 +24,14 @@
 </div>
 <div class="form-layout">
 <aside class="guide"><p class="eyebrow">ЛЮБОПЫТСТВО ПРИВЕТСТВУЕТСЯ</p><h3>Нет слишком<br>простых вопросов!</h3><p>Почему мы видим сны?<br>Как заживает рана?<br>Могут ли вирусы быть полезными?</p><img class="guide-duo" src="assets/vector-luksi.webp" alt="Вектор с планшетом и Люкси с исследовательским прибором" width="338" height="600" loading="lazy"><p class="small">Напиши о том, что тебе действительно интересно. Мы выберем вопросы для будущих выпусков.</p></aside>
-<form id="question-form" aria-label="Вопрос Наноботам">
-<noscript><p class="notice">Для переключения формы нужен JavaScript. Приём заявок пока не подключён.</p></noscript>
-<fieldset id="family-fields" disabled><legend class="sr-only">Для детей и родителей</legend>
-<div class="pair"><label>Как тебя зовут?<input name="childName" autocomplete="given-name" maxlength="80" required placeholder="Только имя"></label><label>Сколько тебе лет? <span class="optional">Необязательно</span><input name="age" type="number" min="1" max="120" inputmode="numeric" placeholder="Возраст"></label></div>
-<label>Что ты хочешь узнать у учёного?<textarea name="question" required maxlength="2000" rows="4" placeholder="Мне всегда было интересно…" aria-describedby="question-hint"></textarea></label><p class="hint" id="question-hint">Один вопрос или несколько. Не указывай фамилию, школу, адрес или сведения о здоровье.</p>
-<label>Электронная почта родителя<input name="parentEmail" type="email" autocomplete="email" maxlength="254" required placeholder="parent@example.ru" aria-describedby="email-hint"></label><p class="hint" id="email-hint">Чтобы команда могла связаться с родителем по поводу вопроса.</p>
-<label class="check"><input name="parentConsent" type="checkbox" required><span>Я родитель или законный представитель и согласен на обработку персональных данных.<small>Черновик формулировки. Документ согласия будет добавлен перед запуском.</small></span></label>
-<label class="check"><input name="namePermission" type="checkbox"><span>Разрешаю упомянуть имя ребёнка в выпуске.<small>Необязательно. Без этого согласия вопрос тоже можно отправить. Текст согласия будет уточнён перед запуском.</small></span></label>
-</fieldset>
-<fieldset id="scientist-fields" disabled hidden><legend class="sr-only">Для учёных</legend>
-<label>Имя и фамилия<input name="scientistName" autocomplete="name" maxlength="160" required></label>
-<label>Организация и должность<input name="organization" maxlength="250" required></label>
-<label>Область научных интересов<input name="field" maxlength="250" required></label>
-<label>О каком исследовании или разработке вы хотели бы рассказать детям?<textarea name="research" rows="4" maxlength="3000" required></textarea></label>
-<label>Ссылка на исследование <span class="optional">Необязательно</span><input name="researchLink" type="url" maxlength="1000" placeholder="https://"></label>
-<label>Контакт для связи<input name="contact" maxlength="254" required placeholder="Электронная почта или Telegram"></label>
-<label class="check"><input name="scientistConsent" type="checkbox" required><span>Согласен на обработку персональных данных.<small>Черновик формулировки. Документ согласия будет добавлен перед запуском.</small></span></label>
-</fieldset>
-<button class="submit" type="submit" disabled><span id="submit-label">Отправить вопрос Наноботам</span><span aria-hidden="true">↗</span></button>
-<p class="preview-explainer">Форма временно недоступна. Мы подключаем приём вопросов; сейчас заполнение и отправка отключены.</p>
-</form>
-<section id="result" class="result" tabindex="-1" aria-labelledby="result-title" hidden><span class="result-mark" aria-hidden="true">✓</span><p class="eyebrow">МАКЕТ ЭКРАНА ПОСЛЕ ОТПРАВКИ</p><h2 id="result-title">Ура! Наноботы получили твой вопрос 💙</h2><p id="result-copy">Возможно, совсем скоро мы отправимся искать на него ответ вместе с настоящими учёными!</p><p class="notice"><strong>Это только предпросмотр.</strong> Сейчас ничего не отправлено.</p><h3>А пока — ещё немного науки</h3><p>Здесь появятся три готовых ролика с учёными после добавления ссылок.</p><ul class="episodes"><li><strong>Вирусы против опухолей</strong><span>Анастасия Липатова · ссылка ожидается</span></li><li><strong>«Органы-на-чипе»</strong><span>Евгений Князев · ссылка ожидается</span></li><li><strong>Бактериофаги</strong><span>Артём Исаев · ссылка ожидается</span></li></ul><button class="back" type="button">Вернуться к форме</button></section>
+<div id="question-form">
+<section id="family-fields" aria-label="Вопрос ребёнка или родителя">
+<p class="notice">Если ты ребёнок, заполни форму вместе с родителем. Укажи только имя — без фамилии, школы, адреса и сведений о здоровье.</p>
+<iframe id="family-frame" title="Задать вопрос учёному — форма для детей и родителей" src="https://forms.yandex.ru/u/6b2153996d2d73336d6d9d7c?iframe=1" name="ya-form-6b2153996d2d73336d6d9d7c" width="100%" height="650" style="border:0;display:block;width:100%;" loading="lazy"></iframe>
+<p class="hint" style="margin-top:16px">Если форма не отображается, <a href="https://forms.yandex.ru/u/6b2153996d2d73336d6d9d7c" target="_blank" rel="noopener noreferrer">открой её в отдельной вкладке</a>.</p>
+</section>
+<section id="scientist-fields" hidden aria-label="Для учёных"><iframe id="scientist-frame" title="Предложить исследование — форма для учёных" src="https://forms.yandex.ru/u/6b2165471f1eb542bc769983?iframe=1" name="ya-form-6b2165471f1eb542bc769983" width="100%" height="850" style="border:0;display:block;width:100%;" loading="lazy"></iframe><p class="hint" style="margin-top:16px">Если форма не отображается, <a href="https://forms.yandex.ru/u/6b2165471f1eb542bc769983" target="_blank" rel="noopener noreferrer">откройте её в отдельной вкладке</a>.</p></section>
+</div>
 </div>
 </section>
 </main><footer class="wrap"><span>© НАНОБОТЫ · ООО «4МЕДС»</span><a href="/">Маленькие герои большого тела ↗</a></footer>
